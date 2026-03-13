@@ -1,0 +1,228 @@
+// @ts-nocheck
+import i18n from 'i18next';
+import { initReactI18next } from 'react-i18next';
+import LanguageDetector from 'i18next-browser-languagedetector';
+
+const resources = {
+  es: {
+    translation: {
+      nav: {
+        dashboard: "Dashboard",
+        treasury: "Tesorería",
+        import: "Importar Dropi",
+        logistics: "Logística",
+        workforce: "Workforce",
+        agentDesk: "Agent Desk", // <--- NUEVO
+        pnl: "P&L",
+        loans: "Préstamos",
+        receivables: "Cuentas por Cobrar",
+        payables: "Cuentas por Pagar",
+        expenses: "Gastos",
+        stores: "Tiendas",
+        partners: "Socios",
+        countries: "Países",
+        settings: "Configuración",
+        configurationTitle: "Configuración",
+        liveOps: "Ops en Vivo",
+        salesToday: "Ventas Hoy"
+      },
+      header: {
+        search: "Buscar órdenes, tiendas, socios...",
+        globalView: "Vista Global",
+        consolidated: "Consolidado Total"
+      },
+      workforce: {
+        titleAdmin: "Gestión de Equipo",
+        subAdmin: "Administración de fuerza laboral, asignaciones y rendimiento global.",
+        inviteBtn: "Invitar Agente",
+        totalAgents: "Total Agentes",
+        activeOrdersTeam: "Órdenes Activas (Equipo)",
+        avgScore: "Score Promedio",
+        directory: "Directorio Operativo",
+        search: "Buscar agente...",
+        thCode: "Código",
+        thAgent: "Agente",
+        thRole: "Rol",
+        thActive: "Órdenes Activas",
+        thScore: "Score",
+        thStatus: "Estado",
+        thAction: "Acción",
+        active: "Activo",
+        inactive: "Inactivo",
+        viewDetail: "Ver Detalle",
+        loadingTeam: "Cargando equipo...",
+        noAgents: "No hay agentes registrados. Haz clic en 'Invitar Agente' para comenzar.",
+        titleDetail: "Escritorio del Agente",
+        subDetail: "Rendimiento y operaciones de",
+        downloadRep: "Descargar Reporte",
+        assignOrd: "Asignar Pedidos",
+        totalManaged: "Total Gestionado",
+        activeTrack: "Tracking Activo",
+        orders: "Pedidos",
+        qualityScore: "Score de Calidad",
+        analyticView: "Vista Analítica",
+        day: "Día", week: "Semana", month: "Mes",
+        minOrders: "Pedidos mínimos/día",
+        avgOrders: "Promedio pedidos/día",
+        maxOrders: "Máximo pedidos/día",
+        liveActions: "Acciones en Vivo",
+        recentAct: "Actividades Recientes",
+        all: "Todos", delivered: "Entregados", inTransit: "En tránsito", pending: "Pendientes", returned: "Devuelto",
+        customize: "Personalizar",
+        thOrderId: "ID Pedido", thProduct: "Producto", thCustomer: "Cliente", thCity: "Ciudad", thDate: "Fecha", thPrice: "Precio",
+        showing: "Mostrando", of: "de",
+        modalTitle: "Asignar Pedidos",
+        modalSub: "Selecciona pedidos pendientes para",
+        searching: "Buscando pedidos pendientes...",
+        excellent: "¡Excelente!",
+        noPending: "No hay pedidos pendientes sin asignar en este momento.",
+        assignBtn: "Asignar",
+        devToast: "Función en desarrollo para la próxima fase.",
+        inviteModalTitle: "Invitar Nuevo Agente",
+        inviteModalSub: "Crea un perfil operativo y envíale acceso a la plataforma.",
+        agentName: "Nombre Completo",
+        agentEmail: "Correo Electrónico",
+        agentRole: "Rol Operativo",
+        agentCountry: "País de Operación",
+        sendInvite: "Enviar Invitación",
+        cancel: "Cancelar"
+      },
+      agentDesk: {
+        title: "Agent Desk",
+        subtitle: "Gestión de pedidos y comunicación con clientes.",
+        inbox: "Bandeja de Entrada",
+        searchOrder: "Buscar pedido o cliente...",
+        noOrders: "No tienes pedidos asignados.",
+        typeMessage: "Escribe un mensaje de WhatsApp...",
+        send: "Enviar",
+        orderDetails: "Detalles del Pedido",
+        customer: "Cliente",
+        city: "Ciudad",
+        price: "Valor a Cobrar",
+        quickActions: "Acciones Rápidas",
+        actionConfirm: "Confirmar Dirección",
+        actionIssue: "Reportar Novedad",
+        actionCarrier: "Escalar a Carrier",
+        timeline: "Línea de Tiempo",
+        selectOrder: "Selecciona un pedido de la lista para comenzar a gestionar."
+      }
+    }
+  },
+  en: {
+    translation: {
+      nav: {
+        dashboard: "Dashboard",
+        treasury: "Treasury",
+        import: "Import Dropi",
+        logistics: "Logistics",
+        workforce: "Workforce",
+        agentDesk: "Agent Desk",
+        pnl: "P&L",
+        loans: "Loans",
+        receivables: "Receivables",
+        payables: "Payables",
+        expenses: "Expenses",
+        stores: "Stores",
+        partners: "Partners",
+        countries: "Countries",
+        settings: "Settings",
+        configurationTitle: "Configuration",
+        liveOps: "Live Ops",
+        salesToday: "Sales Today"
+      },
+      header: {
+        search: "Search orders, stores, partners...",
+        globalView: "Global View",
+        consolidated: "Total Consolidated"
+      },
+      workforce: {
+        titleAdmin: "Workforce Management",
+        subAdmin: "Workforce administration, assignments, and global performance.",
+        inviteBtn: "Invite Agent",
+        totalAgents: "Total Agents",
+        activeOrdersTeam: "Active Orders (Team)",
+        avgScore: "Average Score",
+        directory: "Operational Directory",
+        search: "Search agent...",
+        thCode: "Code",
+        thAgent: "Agent",
+        thRole: "Role",
+        thActive: "Active Orders",
+        thScore: "Score",
+        thStatus: "Status",
+        thAction: "Action",
+        active: "Active",
+        inactive: "Inactive",
+        viewDetail: "View Detail",
+        loadingTeam: "Loading team...",
+        noAgents: "No agents registered. Click 'Invite Agent' to start.",
+        titleDetail: "Agent Desk",
+        subDetail: "Performance and operations of",
+        downloadRep: "Download Report",
+        assignOrd: "Assign Orders",
+        totalManaged: "Total Managed",
+        activeTrack: "Active Tracking",
+        orders: "Orders",
+        qualityScore: "Quality Score",
+        analyticView: "Analytic View",
+        day: "Day", week: "Week", month: "Month",
+        minOrders: "Min orders/day",
+        avgOrders: "Avg orders/day",
+        maxOrders: "Max orders/day",
+        liveActions: "Live Actions",
+        recentAct: "Recent Activities",
+        all: "All", delivered: "Delivered", inTransit: "In transit", pending: "Pending", returned: "Returned",
+        customize: "Customize",
+        thOrderId: "Order ID", thProduct: "Product", thCustomer: "Customer", thCity: "City", thDate: "Date", thPrice: "Price",
+        showing: "Showing", of: "of",
+        modalTitle: "Assign Orders",
+        modalSub: "Select pending orders for",
+        searching: "Searching pending orders...",
+        excellent: "Excellent!",
+        noPending: "No pending unassigned orders at the moment.",
+        assignBtn: "Assign",
+        devToast: "Feature in development for the next phase.",
+        inviteModalTitle: "Invite New Agent",
+        inviteModalSub: "Create an operational profile and send platform access.",
+        agentName: "Full Name",
+        agentEmail: "Email Address",
+        agentRole: "Operational Role",
+        agentCountry: "Country of Operation",
+        sendInvite: "Send Invitation",
+        cancel: "Cancel"
+      },
+      agentDesk: {
+        title: "Agent Desk",
+        subtitle: "Order management and customer communication.",
+        inbox: "Inbox",
+        searchOrder: "Search order or customer...",
+        noOrders: "No assigned orders.",
+        typeMessage: "Type a WhatsApp message...",
+        send: "Send",
+        orderDetails: "Order Details",
+        customer: "Customer",
+        city: "City",
+        price: "Amount to Collect",
+        quickActions: "Quick Actions",
+        actionConfirm: "Confirm Address",
+        actionIssue: "Report Issue",
+        actionCarrier: "Escalate to Carrier",
+        timeline: "Timeline",
+        selectOrder: "Select an order from the list to start managing."
+      }
+    }
+  }
+};
+
+i18n
+  .use(LanguageDetector)
+  .use(initReactI18next)
+  .init({
+    resources,
+    fallbackLng: 'es',
+    interpolation: {
+      escapeValue: false
+    }
+  });
+
+export default i18n;
